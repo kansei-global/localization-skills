@@ -1,0 +1,50 @@
+{
+  "name": "kansei",
+  "owner": {
+    "name": "Kansei",
+    "url": "https://kansei.global"
+  },
+  "description": "Free agent skills from Kansei for localization, brand and web operations.",
+  "plugins": [
+    {
+      "name": "localization-skills",
+      "source": "./",
+      "description": "Twenty skills for taking a product or website into more than one language and market: i18n, RTL and bidi, typography, translation kits, verification, brand and content operations.",
+      "license": "MIT",
+      "author": {
+        "name": "Kansei",
+        "url": "https://kansei.global"
+      },
+      "homepage": "https://github.com/kansei-global/localization-skills",
+      "keywords": [
+        "localization",
+        "i18n",
+        "rtl",
+        "translation",
+        "brand"
+      ],
+      "skills": [
+        "./ai-site-handbook",
+        "./brand-abstract-visuals",
+        "./brand-book-builder",
+        "./brand-language",
+        "./content-chain-journey-map",
+        "./evidence-based-qa",
+        "./i18n-foundation",
+        "./language-switcher",
+        "./locale-commerce-rules",
+        "./localization-verify",
+        "./multi-script-typography",
+        "./multilingual-blog-pipeline",
+        "./multilingual-email-kit",
+        "./one-pager-system",
+        "./positioning-pillars",
+        "./pseudo-localization",
+        "./rtl-ltr-bidi",
+        "./sentence-level-tmx",
+        "./term-rules",
+        "./translation-kit-html"
+      ]
+    }
+  ]
+}

@@ -45,6 +45,26 @@ your languages or your stack beyond what each skill states.
 
 ## How To Use
 
+### Claude Code
+
+Add this repository as a plugin marketplace, then install the plugin. All twenty skills come
+with it.
+
+```
+/plugin marketplace add kansei-global/localization-skills
+/plugin install localization-skills@kansei
+```
+
+On Claude Code 2.1.275 or later, one line does both:
+
+```
+/plugin install localization-skills --marketplace kansei-global/localization-skills
+```
+
+Name a skill directly with its plugin prefix, for example `/localization-skills:rtl-ltr-bidi`.
+
+### Other Agents And The Claude Apps
+
 Copy the folder of the skill you want into the skills directory of your agent, for example
 `~/.claude/skills/` for Claude Code, or upload it as a skill in the Claude apps. The agent
 loads a skill when your request matches its description. You can also name it directly:
