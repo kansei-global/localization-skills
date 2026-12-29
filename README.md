@@ -1,4 +1,4 @@
-# Open Skills: Localization, Brand and Web Operations
+# Localization Skills: Localization, Brand and Web Operations
 
 Twenty free agent skills for teams that take a product or a website into more than one
 language and market. Each skill is a folder with a `SKILL.md` an AI agent can follow, plus
