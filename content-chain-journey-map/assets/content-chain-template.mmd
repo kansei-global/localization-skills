@@ -1,0 +1,54 @@
+flowchart TD
+  %% One diagram per language. Rounded boxes are entry points.
+  %% Dashed boxes are not live yet. Every box needs an arrow out, or an arrow to the exit.
+  subgraph s0["Notice"]
+    n_entry_article(["[Article from search]<br/>organic search"])
+    n_entry_ad(["[Ad]<br/>paid"])
+  end
+  subgraph s1["Explore"]
+    n_home(["[Home page]<br/>site"])
+    n_download_form(["[Guide download form]<br/>site"])
+    n_email_deliver["[Email: here is the guide]<br/>email"]
+  end
+  subgraph s2["Evaluate"]
+    n_email_2["[Email: common mistake]<br/>email"]
+    n_email_3["[Email: case story]<br/>email"]
+  end
+  subgraph s3["Decide"]
+    n_email_offer["[Email: the offer]<br/>email"]
+    n_quote_form(["[Quote form]<br/>site"])
+    n_confirm["[Email: we have your request]<br/>email"]
+    n_person["[Personal follow-up]<br/>phone"]
+  end
+  subgraph s4["Start"]
+    n_order_confirm["[Email: order confirmed, what happens next]<br/>email"]
+  end
+  subgraph s5["Use"]
+    n_checkin["[Email: check-in]<br/>email"]
+    n_monthly["[Monthly note]<br/>email"]
+  end
+  subgraph s6["Return"]
+    n_reorder["[Email: time to reorder]<br/>email"]
+    n_reorder_page["[Reorder page]<br/>site"]
+  end
+  n_entry_article -- "link at the end" --> n_download_form
+  n_entry_ad -- "click" --> n_download_form
+  n_home -- "main button" --> n_quote_form
+  n_download_form -- "form sent" --> n_email_deliver
+  n_email_deliver -- "3 days" --> n_email_2
+  n_email_2 -- "6 days" --> n_email_3
+  n_email_3 -- "7 days" --> n_email_offer
+  n_email_offer -- "click" --> n_quote_form
+  n_quote_form -- "form sent" --> n_confirm
+  n_confirm -- "quote sent" --> n_person
+  n_person -- "order placed" --> n_order_confirm
+  n_order_confirm -- "30 days" --> n_checkin
+  n_checkin -- "next monthly send" --> n_monthly
+  n_monthly -- "reorder interval" --> n_reorder
+  n_reorder -- "click" --> n_reorder_page
+  n_reorder_page --> exit_node
+  exit_node(("Exit: handover, done or unsubscribed"))
+  n_confirm:::planned
+  n_checkin:::planned
+  classDef planned stroke-dasharray: 5 5
+  classDef deadend stroke-width:4px

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact - Northwind Tools</title>
+<meta name="description" content="Send a message to Northwind Tools. We answer within one working day.">
+<link rel="canonical" href="https://www.example.com/contact/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top" data-l10n-group="shared-nav">
+  <a class="logo" href="/" aria-label="Northwind Tools home">Northwind Tools</a>
+  <nav aria-label="Main menu">
+    <a href="/">Home</a>
+    <a href="/pricing/">Pricing</a>
+    <a href="/contact/">Contact us</a>
+  </nav>
+  <div class="langs" translate="no">
+    <a hreflang="en" lang="en" href="/">English</a>
+    <a hreflang="de" lang="de" href="/de/">Deutsch</a>
+    <a hreflang="he" lang="he" href="/he/">עברית</a>
+  </div>
+</header>
+<main>
+  <h1>Contact us</h1>
+  <form id="f" action="/contact/" method="post">
+    <label for="n">Full name</label>
+    <input id="n" name="name" placeholder="Jane Smith" required>
+    <label for="e">Work email</label>
+    <input id="e" name="email" type="email" placeholder="jane@example.com" required>
+    <label for="m">How can we help?</label>
+    <textarea id="m" name="message" placeholder="Tell us which model you use"></textarea>
+    <input type="submit" value="Send message">
+  </form>
+  <p id="status" aria-live="polite"></p>
+  <p>Call us on <a href="tel:+15550100">+1 555 0100</a>, Monday to Friday.</p>
+</main>
+<footer data-l10n-group="shared-footer">
+  <p>Northwind Tools Ltd. All rights reserved.</p>
+  <p><a href="/contact/">Talk to our team</a> or write to <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+</footer>
+<script src="/assets/t-helper.js"></script>
+<script src="/assets/app.js"></script>
+</body>
+</html>

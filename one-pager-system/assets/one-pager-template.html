@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!--
+  Two-sided one-pager template, filled with copy for a fictional company.
+  1. Set lang and dir on <html>. Add class="letter" for US Letter.
+  2. Replace the copy block by block. Keep each block inside its data-max-words budget.
+  3. Check budgets:  python3 scripts/word_budget.py one-pager-template.html
+  4. Open in a Chromium-based browser, print to PDF, margins None, background graphics on.
+  The file loads nothing from the network.
+-->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northwind Tools - One-Pager</title>
+<link rel="stylesheet" href="one-pager.css">
+</head>
+<body>
+
+<!-- ================= SIDE 1: THE PROMISE ================= -->
+<section class="page" id="side-1" aria-label="Side 1">
+
+  <header class="hero block">
+    <svg class="hero-art mirror-rtl" viewBox="0 0 200 260" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <g fill="none" stroke="#F2A65A" stroke-width="1">
+        <path d="M0 210 H70 L110 150 H200"/>
+        <path d="M0 230 H90 L130 170 H200" opacity="0.6"/>
+        <path d="M0 190 H50 L90 130 H200" opacity="0.35"/>
+      </g>
+      <circle cx="110" cy="150" r="4" fill="#F2A65A"/>
+      <circle cx="170" cy="150" r="9" fill="none" stroke="#F2A65A" stroke-width="1.5"/>
+      <circle cx="170" cy="150" r="3" fill="#F2A65A"/>
+    </svg>
+    <div class="brandrow">
+      <span class="logo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#F2A65A"/><path d="M6 17V7l12 10V7" fill="none" stroke="#1D2327" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <bdi>Northwind Tools</bdi>
+      </span>
+      <span class="small" style="color:var(--band-muted)" data-block="tagline" data-max-words="8">Tool rental for small building firms</span>
+    </div>
+    <p class="kicker" data-block="kicker" data-max-words="6">On site, on time</p>
+    <h1 class="h1" data-block="headline" data-max-words="10">Tools on site by 7. Fixed the same day.</h1>
+    <p class="sub" data-block="subhead" data-max-words="22">Professional tool rental for small building firms, delivered to your site and repaired on the spot if anything fails.</p>
+    <div class="proofline" data-block="hero-proof" data-max-words="22">
+      <div class="fig"><span class="num"><bdi>97%</bdi></span><span class="lbl">of deliveries arrived on time in 2025*</span></div>
+      <div class="fig"><span class="num"><bdi>4 h</bdi></span><span class="lbl">to replace or repair a failed tool, in our service area</span></div>
+    </div>
+  </header>
+
+  <div class="main">
+    <section class="context block">
+      <div>
+        <p class="kicker" style="color:var(--accent);margin-block-end:2mm" data-block="context-kicker" data-max-words="5">The situation</p>
+        <p class="body" data-block="context" data-max-words="45">A crew waiting for a tool costs more per hour than any rental. Buying ties up money in equipment that sits idle most of the year. Store rental looks cheap until someone spends two hours collecting and returning, and nobody comes when the tool breaks.</p>
+      </div>
+      <div class="callout">
+        <h2 class="h3" data-block="shift-title" data-max-words="8">We bring it. We fix it.</h2>
+        <p class="body" data-block="shift" data-max-words="30">Order by 16:00 and the tool is on site by 7:00 the next working day, serviced and tested. If it fails, we replace or repair it within four working hours.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="offers-kicker" data-max-words="5">What you get</p>
+        <h2 class="h2" data-block="offers-title" data-max-words="9">One call covers all three.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="idx">01</span>
+          <h3 class="h3" data-block="offer-1-name" data-max-words="4">Site Delivery</h3>
+          <p class="outcome" data-block="offer-1-outcome" data-max-words="12">Your crew starts on time, with the right tool already there.</p>
+          <p class="body" data-block="offer-1-body" data-max-words="28">We deliver and collect at the site gate. Nobody leaves the job to stand in a queue. The cut-off and arrival times are written into the rental terms.</p>
+        </article>
+        <article class="card featured">
+          <span class="idx">02</span>
+          <h3 class="h3" data-block="offer-2-name" data-max-words="4">Same-Day Repair</h3>
+          <p class="outcome" data-block="offer-2-outcome" data-max-words="12">A broken tool costs you hours, not days.</p>
+          <p class="body" data-block="offer-2-body" data-max-words="28">Two service vans are on the road every working day. Inside our service area, a replacement or a technician reaches you within four working hours.</p>
+        </article>
+        <article class="card">
+          <span class="idx">03</span>
+          <h3 class="h3" data-block="offer-3-name" data-max-words="4">Ready-To-Work Fleet</h3>
+          <p class="outcome" data-block="offer-3-outcome" data-max-words="12">You can trust what arrives.</p>
+          <p class="body" data-block="offer-3-body" data-max-words="28">Every tool is serviced and tested between rentals and carries a dated tag. We keep a workshop record for each serial number.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <footer class="foot small muted">
+    <span><bdi>Northwind Tools</bdi></span>
+    <span><bdi>1 / 2</bdi></span>
+  </footer>
+</section>
+
+<!-- ================= SIDE 2: THE PROOF AND THE NEXT STEP ================= -->
+<section class="page" id="side-2" aria-label="Side 2">
+
+  <div class="main" style="padding-block-start:11mm">
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="results-kicker" data-max-words="5">Our record</p>
+        <h2 class="h2" data-block="results-title" data-max-words="9">Numbers from our own logs.</h2>
+      </div>
+      <div class="results">
+        <div class="res"><span class="num"><bdi>1,940</bdi></span><span class="lbl" data-block="result-1-label" data-max-words="3">On time</span><p class="small muted" data-block="result-1" data-max-words="14">of 2,000 deliveries reached the site by 7:00 in 2025*</p></div>
+        <div class="res"><span class="num"><bdi>2 h 40</bdi></span><span class="lbl" data-block="result-2-label" data-max-words="3">Repair time</span><p class="small muted" data-block="result-2" data-max-words="14">average time from call to working tool in 2025*</p></div>
+        <div class="res"><span class="num"><bdi>8 in 10</bdi></span><span class="lbl" data-block="result-3-label" data-max-words="3">Come back</span><p class="small muted" data-block="result-3" data-max-words="14">firms that rented in 2024 rented again in 2025*</p></div>
+        <div class="res"><span class="num"><bdi>310</bdi></span><span class="lbl" data-block="result-4-label" data-max-words="3">Tools</span><p class="small muted" data-block="result-4" data-max-words="14">in the fleet, each with a dated service tag</p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="steps-kicker" data-max-words="5">Getting started</p>
+        <h2 class="h2" data-block="steps-title" data-max-words="9">From call to working tool in four steps.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="idx">01</span><h3 class="h3" data-block="step-1-name" data-max-words="3">Call or book</h3><p class="small muted" data-block="step-1" data-max-words="18">Tell us the job and the dates. We suggest the tool if you are not sure.</p></div>
+        <div class="step"><span class="idx">02</span><h3 class="h3" data-block="step-2-name" data-max-words="3">We deliver</h3><p class="small muted" data-block="step-2" data-max-words="18">On site by 7:00 the next working day, with a five-minute handover.</p></div>
+        <div class="step"><span class="idx">03</span><h3 class="h3" data-block="step-3-name" data-max-words="3">You work</h3><p class="small muted" data-block="step-3" data-max-words="18">If anything fails, one call brings a replacement or a technician.</p></div>
+        <div class="step"><span class="idx">04</span><h3 class="h3" data-block="step-4-name" data-max-words="3">We collect</h3><p class="small muted" data-block="step-4" data-max-words="18">Leave it at the gate. One invoice for the days you used.</p></div>
+      </div>
+    </section>
+
+    <section class="trust block">
+      <figure>
+        <blockquote data-block="quote" data-max-words="30">"The saw died at ten. By one we were cutting again. I stopped buying backup tools after that."</blockquote>
+        <figcaption class="small muted by" data-block="quote-by" data-max-words="12">Site manager, a twelve-person renovation firm (quoted with permission)</figcaption>
+      </figure>
+      <div>
+        <p class="small muted" style="margin-block-end:2mm" data-block="trust-label" data-max-words="8">Firms that rent from us</p>
+        <div class="names"><span>Harbor Build</span><span>Elm Street Roofing</span><span>Castle Interiors</span><span>Ridge Carpentry</span><span>Bright Kitchens</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="cta block">
+    <p class="kicker" data-block="cta-kicker" data-max-words="6">Your next job</p>
+    <h2 class="h2" data-block="cta-title" data-max-words="12">Tell us the job. We will have the tool there.</h2>
+    <div class="row">
+      <a class="btn" data-cta="primary" data-block="cta-button" data-max-words="5" href="https://example.com/book">Book a delivery
+        <svg class="mirror-rtl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="secondary" data-cta="secondary" data-block="cta-secondary" data-max-words="10" href="https://example.com/price-list">Not ready yet? See the price list</a>
+    </div>
+    <div class="contacts">
+      <a href="mailto:hello@example.com"><bdi>hello@example.com</bdi></a>
+      <a href="https://example.com"><bdi>example.com</bdi></a>
+      <span><bdi>555 0100</bdi></span>
+    </div>
+  </section>
+
+  <div class="footnotes block" style="padding-block-start:3mm">
+    <p class="note" data-block="footnote-1" data-max-words="25"><bdi>* Northwind Tools delivery and workshop records, January to December 2025. Service area only.</bdi></p>
+  </div>
+  <footer class="foot small muted">
+    <span><bdi>Northwind Tools</bdi></span>
+    <span><bdi>2 / 2</bdi></span>
+  </footer>
+</section>
+
+<!-- Screen-only fit check. It marks a page whose content is taller than the sheet. No network use. -->
+<script>
+(function () {
+  function check() {
+    var bad = 0;
+    document.querySelectorAll('.page').forEach(function (p) {
+      var over = p.scrollHeight > p.clientHeight + 1 || p.scrollWidth > p.clientWidth + 1;
+      p.classList.toggle('overflowing', over);
+      if (over) { bad += 1; }
+    });
+    var w = document.querySelector('.fit-warning');
+    if (bad && !w) {
+      w = document.createElement('div');
+      w.className = 'fit-warning screen-only';
+      document.body.appendChild(w);
+    }
+    if (w) { w.textContent = bad ? bad + ' page(s) overflow. Cut copy until the red outline disappears.' : ''; w.style.display = bad ? '' : 'none'; }
+    document.documentElement.setAttribute('data-overflow', String(bad));
+  }
+  window.addEventListener('load', check);
+  window.addEventListener('resize', check);
+})();
+</script>
+</body>
+</html>

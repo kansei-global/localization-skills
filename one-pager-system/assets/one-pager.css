@@ -1,0 +1,208 @@
+/*
+  Two-sided one-pager print stylesheet.
+  - Page size: A4 by default. Add class="letter" on <html> for US Letter.
+  - Direction: set dir="rtl" on <html> for right-to-left languages. All spacing
+    uses logical properties, so the layout mirrors without extra rules.
+  - Edit the tokens in :root first. Do not hardcode colors further down.
+  - Print from a Chromium-based browser: margins "None", background graphics on.
+*/
+
+:root {
+  /* Brand tokens: replace with your own. Check contrast for every pair you use. */
+  --paper: #FFFFFF;
+  --surface: #F1F3F5;
+  --ink: #1D2327;
+  --muted: #59636B;
+  --line: #D5DADE;
+  --band: #1D2327;            /* dark band background */
+  --band-text: #FFFFFF;
+  --band-muted: #C9D0D5;
+  --accent: #A84F0A;          /* buttons and key figures on light surfaces */
+  --accent-on-band: #F2A65A;  /* accent used on the dark band */
+  --accent-contrast: #FFFFFF;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Hebrew",
+          "Noto Sans Arabic", Arial, sans-serif;
+
+  --page-w: 210mm;
+  --page-h: 297mm;
+  --gutter: 13mm;             /* inline padding of every block */
+  --gap: 5mm;
+  --radius: 2.5mm;
+}
+
+html.letter {
+  --page-w: 8.5in;
+  --page-h: 11in;
+}
+/* Letter is about 18 mm shorter than A4, so fixed blocks get tighter padding. */
+html.letter .hero { padding-block: 9mm 9mm; }
+html.letter .cta { padding-block: 7mm 6mm; }
+html.letter .card { padding: 4.5mm; }
+html.letter .main { padding-block: 2mm; gap: 2mm; }
+html.letter .section-head { margin-block-end: 3mm; }
+
+@page a4 { size: A4; margin: 0; }
+@page letter { size: 8.5in 11in; margin: 0; }
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #8A949C;
+  font-family: var(--font);
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  page: a4;
+  width: var(--page-w);
+  height: var(--page-h);
+  margin: 8mm auto;
+  background: var(--paper);
+  overflow: hidden;             /* nothing may spill to a third page */
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  break-after: page;
+  break-inside: avoid;
+}
+html.letter .page { page: letter; }
+.page:last-of-type { break-after: auto; }
+
+@media print {
+  html, body { background: none; }
+  .page { margin: 0; }
+  .screen-only { display: none !important; }
+}
+
+/* ---------- Type scale (points, because this is a print piece) ---------- */
+h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; }
+.kicker   { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.h1       { font-size: 30pt; font-weight: 800; line-height: 1.08; }
+.sub      { font-size: 13.5pt; font-weight: 400; line-height: 1.35; }
+.h2       { font-size: 19pt; font-weight: 800; line-height: 1.15; }
+.h3       { font-size: 12.5pt; font-weight: 700; line-height: 1.2; }
+.body     { font-size: 10.5pt; line-height: 1.45; }
+.small    { font-size: 9pt;  line-height: 1.4; }
+.note     { font-size: 7pt; line-height: 1.4; color: var(--muted); }
+.muted    { color: var(--muted); }
+
+/* Scripts with joined letters or no case: no tracking, no forced uppercase, more leading. */
+:lang(ar), :lang(fa), :lang(ur), :lang(he), :lang(yi) { letter-spacing: 0 !important; text-transform: none !important; }
+:lang(ar) .body, :lang(fa) .body, :lang(ur) .body { line-height: 1.7; }
+
+/* Keep numbers, codes and Latin names in one piece inside right-to-left text. */
+bdi, .ltr { unicode-bidi: isolate; }
+.ltr { direction: ltr; display: inline-block; }
+.nowrap { white-space: nowrap; }
+
+/* ---------- Blocks ---------- */
+.block { padding-inline: var(--gutter); }
+
+.hero {
+  flex: none;                   /* fixed blocks never shrink, so overflow shows up in .main */
+  background: var(--band);
+  color: var(--band-text);
+  padding-block: 12mm 12mm;
+  display: flex;
+  flex-direction: column;
+  gap: 4mm;
+  position: relative;
+  overflow: hidden;
+}
+.hero .brandrow { display: flex; align-items: center; justify-content: space-between; margin-block-end: 5mm; }
+.logo { display: inline-flex; align-items: center; gap: 2.5mm; font-weight: 800; font-size: 11pt; color: inherit; text-decoration: none; }
+.logo svg { width: 7mm; height: 7mm; flex: none; }
+.hero .kicker { color: var(--accent-on-band); }
+.hero .h1 { max-inline-size: 165mm; }
+.hero .sub { color: var(--band-muted); max-inline-size: 140mm; }
+.hero-art {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inline-size: 70mm;
+  opacity: 0.5;
+  pointer-events: none;
+}
+/* Directional art mirrors in right-to-left layouts. Logos never do. */
+[dir="rtl"] .mirror-rtl { transform: scaleX(-1); }
+
+.proofline { display: flex; gap: 9mm; margin-block-start: 3mm; }
+.proofline .fig { display: flex; align-items: baseline; gap: 2.5mm; max-inline-size: 75mm; }
+.proofline .num { white-space: nowrap; font-size: 22pt; font-weight: 800; color: var(--accent-on-band); }
+.proofline .lbl { font-size: 9.5pt; line-height: 1.3; color: var(--band-muted); }
+
+.main { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: space-evenly; padding-block: 4mm; gap: 3mm; }
+
+.context { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--gap); align-items: stretch; }
+.context .callout {
+  background: var(--surface);
+  border-inline-start: 1.2mm solid var(--accent);
+  border-radius: var(--radius);
+  padding: 4.5mm 5mm;
+  display: flex; flex-direction: column; gap: 2mm; justify-content: center;
+}
+
+.section-head { display: flex; flex-direction: column; gap: 1.5mm; margin-block-end: 4mm; }
+.section-head .kicker { color: var(--accent); }
+
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4mm; }
+.card {
+  border: 0.3mm solid var(--line);
+  border-radius: var(--radius);
+  padding: 5.5mm;
+  display: flex; flex-direction: column; gap: 2.5mm;
+  background: var(--paper);
+}
+.card.featured { background: var(--surface); border-color: var(--accent); }
+.card .idx { font-size: 8pt; font-weight: 700; color: var(--accent); }
+.card .outcome { font-size: 10.5pt; font-weight: 700; line-height: 1.3; min-block-size: 2.6em; } /* equal height keeps bodies aligned */
+.card .body { color: var(--muted); }
+
+.results { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.results .res { padding-inline: 4mm; border-inline-start: 0.3mm solid var(--line); display: flex; flex-direction: column; gap: 1.2mm; }
+.results .res:first-child { border-inline-start: 0; padding-inline-start: 0; }
+.results .num { white-space: nowrap; font-size: 26pt; font-weight: 800; color: var(--accent); line-height: 1; }
+.results .lbl { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4mm; counter-reset: step; }
+.step { display: flex; flex-direction: column; gap: 1.5mm; padding-block-start: 3mm; border-block-start: 0.8mm solid var(--ink); }
+.step .idx { font-size: 8pt; font-weight: 700; color: var(--accent); }
+
+.trust { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--gap); align-items: center; }
+.trust blockquote { font-size: 13.5pt; line-height: 1.4; font-weight: 600; }
+.trust .by { margin-block-start: 2mm; }
+.trust .names { display: flex; flex-wrap: wrap; gap: 2mm; }
+.trust .names span { border: 0.3mm solid var(--line); border-radius: 1.5mm; padding: 1.8mm 3.2mm; font-size: 9pt; font-weight: 700; color: var(--muted); }
+
+.cta {
+  flex: none;
+  background: var(--band);
+  color: var(--band-text);
+  padding-block: 9mm 7mm;
+  display: flex; flex-direction: column; gap: 3.5mm;
+}
+.cta .kicker { color: var(--accent-on-band); }
+.cta .row { display: flex; align-items: center; gap: 6mm; flex-wrap: wrap; margin-block-start: 1mm; }
+.btn {
+  display: inline-flex; align-items: center; gap: 2.5mm;
+  background: var(--accent); color: var(--accent-contrast);
+  font-size: 11pt; font-weight: 700; text-decoration: none;
+  padding: 3.2mm 6mm; border-radius: 10mm;
+}
+.btn svg { width: 4mm; height: 4mm; }
+.cta a.secondary { color: var(--band-text); font-size: 10pt; }
+.contacts { display: flex; flex-wrap: wrap; gap: 3mm 9mm; margin-block-start: 3mm; padding-block-start: 3.5mm; border-block-start: 0.3mm solid rgba(255, 255, 255, 0.25); font-size: 9.5pt; }
+.contacts a { color: var(--band-text); text-decoration: none; }
+
+.foot { flex: none; display: flex; justify-content: space-between; align-items: center; padding-block: 3.5mm; border-block-start: 0.3mm solid var(--line); margin-inline: var(--gutter); padding-inline: 0; }
+.footnotes { flex: none; padding-block: 0 3mm; display: flex; flex-direction: column; gap: 0.6mm; }
+.footnotes p { display: block; }
+
+/* ---------- Screen-only fit warning (see the script at the end of the HTML) ---------- */
+.page.overflowing { outline: 1.5mm solid #C62828; }
+.fit-warning { position: fixed; inset-block-start: 0; inset-inline: 0; background: #C62828; color: #fff; font: 700 13px/1.4 var(--font); padding: 8px 14px; z-index: 10; }

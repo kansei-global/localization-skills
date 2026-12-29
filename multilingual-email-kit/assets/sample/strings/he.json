@@ -1,0 +1,25 @@
+{
+  "_meta": {"lang": "he", "dir": "rtl", "lang_path": "he/", "font_stack": "Arial, Helvetica, sans-serif"},
+  "shared": {
+    "signoff": "הצוות של Northwind Tools",
+    "footer_reason": "המייל הזה נשלח אליך כי הזמנת מ-Northwind Tools.",
+    "footer_prefs": "העדפות דיוור"
+  },
+  "order-confirmation": {
+    "subject": "ההזמנה שלך אושרה: {{order_number}}",
+    "preheader": "אנחנו אורזים אותה עכשיו. כך זה ממשיך מכאן.",
+    "greeting": "שלום {{first_name}},",
+    "thanks": "תודה על ההזמנה. אנחנו אורזים אותה עכשיו.",
+    "order_line": "הזמנה {{order_number}}: <b>TorqueSet 40</b>, משלוח עד {{delivery_date}}.",
+    "cta": "לצפייה בהזמנה"
+  },
+  "setup-tips": {
+    "subject": "שני דברים לעשות לפני השימוש הראשון",
+    "preheader": "הכנה קצרה שחוסכת זמן בהמשך.",
+    "greeting": "שלום {{first_name}},",
+    "intro": "ה-TorqueSet 40 כבר אמור להיות אצלך. שני צעדים קצרים לפני שמתחילים:",
+    "tip_1": "לטעון את הסוללה עד הסוף. זה לוקח כשעתיים.",
+    "tip_2": "לכוון את המומנט לדרגה 3 בעבודה הראשונה.",
+    "cta": "למדריך ההתקנה"
+  }
+}

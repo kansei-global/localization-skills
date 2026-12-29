@@ -1,0 +1,44 @@
+{
+  "_comment": "Example rules for the fictional company Acme Health. Replace with the brand's own lists.",
+  "banned_words": [
+    { "term": "utilize", "replace": "use" },
+    { "term": "synergy", "replace": "say what the two things do together", "inflect": false },
+    { "term": "revolutionary", "replace": "say what changed, with a number", "inflect": false },
+    { "term": "guarantee", "replace": "only if the contract says so", "severity": "warning" },
+    { "term": "very", "replace": "delete, or pick a stronger word", "severity": "warning", "inflect": false },
+    { "term": "simply", "replace": "delete", "severity": "warning", "inflect": false },
+    { "term": "world-class", "replace": "state the fact that earns it", "inflect": false },
+    { "term": "patient", "replace": "member", "note": "Acme Health says member", "severity": "warning" }
+  ],
+  "banned_phrases": [
+    { "term": "click here", "replace": "name the destination in the link text" },
+    { "term": "in today's fast-paced world", "replace": "delete, start with the point" },
+    { "term": "we are excited to announce", "replace": "state the news" },
+    { "term": "touching base", "replace": "bring one new fact or one clear next step" },
+    { "term": "best in class", "replace": "state the fact that earns it" },
+    { "term": "at the end of the day", "replace": "delete" }
+  ],
+  "banned_patterns": [
+    { "regex": "\\b(?:100|one hundred) ?(?:%|percent) (?:safe|secure|accurate)\\b", "message": "absolute claim", "replace": "state the measured figure and its source" },
+    { "regex": "(?<=\\S) {2,}(?=\\S)", "message": "double space", "severity": "warning" }
+  ],
+  "banned_characters": [
+    { "char": "\u2014", "name": "em dash", "replace": "comma, period or hyphen" },
+    { "char": "\u2013", "name": "en dash", "replace": "hyphen or the word to" },
+    { "char": "\u2026", "name": "ellipsis", "replace": "finish the sentence", "severity": "warning" }
+  ],
+  "names": [
+    { "correct": "Acme Health", "wrong": ["AcmeHealth", "Acme health", "ACME Health", "Acme-Health"] }
+  ],
+  "style": {
+    "max_sentence_words": 30,
+    "max_avg_sentence_words": 20,
+    "max_paragraph_sentences": 5,
+    "allow_exclamation": false,
+    "allow_all_caps_words": false,
+    "all_caps_allow": ["HTML", "JSON", "HIPAA", "WCAG"],
+    "heading_case": "title",
+    "proper_nouns": ["Monday"],
+    "no_repeated_words": true
+  }
+}

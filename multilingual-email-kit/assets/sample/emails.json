@@ -1,0 +1,15 @@
+{
+  "source_language": "en",
+  "merge_field_pattern": "\\{\\{\\s*[A-Za-z0-9_.]+\\s*\\}\\}",
+  "do_not_translate": ["Northwind Tools", "TorqueSet 40"],
+  "links": {
+    "account": "https://example.com/{lang_path}account",
+    "guide": "https://example.com/{lang_path}guides/first-setup",
+    "preferences": "https://example.com/{lang_path}email-preferences"
+  },
+  "plain_text_footer": "<p>[[t:shared.footer_reason]]</p><p><a href=\"[[url:preferences]]\">[[t:shared.footer_prefs]]</a></p>",
+  "emails": [
+    {"id": "order-confirmation", "type": "transactional", "trigger": "order paid", "delay": "immediately"},
+    {"id": "setup-tips", "type": "nurture", "trigger": "order delivered", "delay": "3 days"}
+  ]
+}

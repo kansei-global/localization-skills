@@ -1,0 +1,2 @@
+id,title,type,stage,segment,language,channel,entry,next,trigger,measure,owner,status
+[short-id],[what the asset is],[page/form/email/ad/download/call],[stage name],[segment or all],[language code],[where it is seen],[yes if an entry point],[id of the single next asset or EXIT],[what moves the reader on],[one number that shows it works],[who keeps it current],[live/draft/build/missing]

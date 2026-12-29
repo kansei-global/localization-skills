@@ -1,0 +1,19 @@
+{
+  "site_url": "https://www.example.com",
+  "source": "en",
+  "strings": ["assets/strings.json"],
+  "dnt": ["Northwind Tools", "TorqueSet 40", "TorqueSet 90", "re:\\$\\d[\\d,]*(?:\\.\\d+)?"],
+  "locales": {
+    "en": {"lang": "en", "dir": "ltr", "path": "", "name": "English", "published": true},
+    "de": {"lang": "de", "dir": "ltr", "path": "de", "name": "Deutsch", "published": true,
+           "values": {"$149": "139 €", "$229": "215 €", "$200": "190 €", "+1 555 0100": "+49 30 5550100", "tel:+15550100": "tel:+49305550100"},
+           "forbidden": ["Drehmomentschlüssel-Lösung"]},
+    "he": {"lang": "he", "dir": "rtl", "path": "he", "name": "עברית", "published": true,
+           "values": {"$149": "549 ₪", "$229": "849 ₪", "$200": "750 ₪"},
+           "layout": {
+             "remove": ["<p class=\"promo\">.*?</p>\\s*"],
+             "replace": [["(<td>)(549 ₪|849 ₪)(</td>)", "\\1<bdi>\\2</bdi>\\3"]],
+             "css": ".hero .lead{line-height:1.7}"
+           }}
+  }
+}

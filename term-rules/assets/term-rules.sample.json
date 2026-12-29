@@ -1,0 +1,32 @@
+{
+  "language": "he",
+  "word_boundaries": true,
+  "ignore_marks": true,
+  "prefixes": ["ו", "ה", "ב", "ל", "מ", "ש", "כ"],
+  "max_prefixes": 3,
+  "rules": [
+    {
+      "id": "no-aggressive",
+      "type": "forbidden",
+      "reason": "The borrowed adjective for 'aggressive' describes violence or a harsh treatment. In business copy use the word for 'accelerated'. For prices use 'competitive' and rewrite by hand.",
+      "decided_by": "Market owner with the native reviewer, 2027-03",
+      "forms": {
+        "אגרסיבי": "מואץ",
+        "אגרסיבית": "מואצת",
+        "אגרסיביים": "מואצים",
+        "אגרסיביות": "מואצות"
+      },
+      "stem": "אגרסיב",
+      "exceptions": ["חומר ניקוי אגרסיבי", "חומרי ניקוי אגרסיביים"]
+    },
+    {
+      "id": "brand-in-latin",
+      "type": "preferred",
+      "reason": "The company name is written in Latin letters in every language.",
+      "decided_by": "Brand owner, 2027-01",
+      "forms": {
+        "נורת'ווינד": "Northwind"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+id,title,type,stage,segment,language,channel,entry,next,trigger,measure,owner,status
+ad-search,Search ad: tool sets for small workshops,ad,Notice,workshop-owner,en,paid search,yes,guide-landing,click,click rate,Marketing,live
+article-first-set,Article: choosing a first tool set,article,Notice,workshop-owner,en,organic search,yes,guide-landing,link at the end of the article,clicks to the guide,Marketing,live
+referral-card,Referral card in every parcel,print,Notice,all,en,referral,yes,home,scan of the code,visits from the code,Operations,live
+home,Home page,page,Explore,all,en,site,yes,range-page,main button,clicks on the main button,Marketing,live
+range-page,Starter ranges page,page,Explore,workshop-owner,en,site,,quote-form,button under each range,quote form opens,Marketing,live
+school-page,Class sets for schools page,page,Explore,school,en,site,yes,class-set-calculator,main button,calculator starts,Marketing,live
+guide-landing,Workshop setup guide: download form,form,Explore,workshop-owner,en,site,yes,email-guide,form sent,form completion rate,Marketing,live
+email-guide,Email: here is your guide,email,Explore,workshop-owner,en,email,,email-pick,3 days after the download,open rate,Marketing,live
+class-set-calculator,Class set calculator,tool,Evaluate,school,en,site,,quote-form,result shown,calculator completions,Marketing,build
+email-pick,Email: three questions before buying a set,email,Evaluate,workshop-owner,en,email,,email-story,5 days later,click rate,Marketing,draft
+email-story,Email: how one workshop cut tool loss,email,Evaluate,workshop-owner,en,email,,email-checklist,6 days later,click rate,Marketing,draft
+email-checklist,Email: comparison checklist,email,Evaluate,workshop-owner,en,email,,email-offer,7 days later,download rate,Marketing,draft
+email-offer,Email: ask for a starter set quote,email,Decide,workshop-owner,en,email,,quote-form,click on the button,quote form opens,Sales,draft
+quote-form,Quote request form,form,Decide,all,en,site,yes,email-quote-confirm,form sent,requests per week,Sales,live
+email-quote-confirm,Email: we have your request,email,Decide,all,en,email,,sales-call,quote sent by a person,time to quote,Sales,missing
+sales-call,Follow-up call after the quote,call,Decide,all,en,phone,,email-order-confirm,order placed,quote to order rate,Sales,live
+email-order-confirm,Email: order confirmed and what happens next,email,Start,all,en,email,,email-care,2 days after delivery,support questions in week 1,Operations,live
+email-care,Email: care guide for your tools,email,Start,all,en,email,,email-checkin,30 days after delivery,guide opens,Operations,draft
+email-checkin,Email: is the set doing its job,email,Use,all,en,email,,note-monthly,next monthly send,replies,Sales,missing
+note-monthly,Workshop note: one tip a month,email,Use,all,en,email,,email-reorder,6 months after the order,open rate and unsubscribes,Marketing,missing
+email-reorder,Email: time to check wear parts,email,Return,all,en,email,,reorder-page,click on the button,reorder rate,Sales,missing
+reorder-page,Reorder page with the last order filled in,page,Return,all,en,site,,EXIT,order placed,repeat orders,Sales,build
+home-de,Startseite,page,Explore,all,de,site,yes,quote-form-de,main button,clicks on the main button,Marketing,live
+quote-form-de,Angebotsformular,form,Decide,all,de,site,yes,email-quote-confirm-de,form sent,requests per week,Sales,live
+email-quote-confirm-de,E-Mail: Anfrage erhalten,email,Decide,all,de,email,,sales-call-de,quote sent by a person,time to quote,Sales,missing
+sales-call-de,Anruf nach dem Angebot,call,Decide,all,de,phone,,EXIT,order placed,quote to order rate,Sales,live

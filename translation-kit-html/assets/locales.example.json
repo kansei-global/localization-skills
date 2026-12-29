@@ -1,0 +1,26 @@
+{
+  "site_url": "https://www.example.com",
+  "base_path": "/",
+  "source": "en",
+  "strings": ["assets/strings.json"],
+  "dnt": ["Acme Health", "CareLine", "re:\\$\\d[\\d,]*(?:\\.\\d+)?"],
+  "exclude": ["^drafts/"],
+  "forbidden": [],
+  "locales": {
+    "en": {"lang": "en", "dir": "ltr", "path": "", "name": "English", "published": true},
+    "fr": {
+      "lang": "fr-FR", "dir": "ltr", "path": "fr", "name": "Français", "published": false,
+      "values": {"$29": "27 €", "+1 555 0100": "+33 1 55 55 01 00"},
+      "forbidden": []
+    },
+    "ar": {
+      "lang": "ar", "dir": "rtl", "path": "ar", "name": "العربية", "published": false,
+      "values": {"$29": "109 ر.س"},
+      "layout": {
+        "remove": ["<section id=\"us-only-offer\">.*?</section>\\s*"],
+        "replace": [["class=\"hero-image\"", "class=\"hero-image flipped\""]],
+        "css": ".hero h1{line-height:1.5}"
+      }
+    }
+  }
+}

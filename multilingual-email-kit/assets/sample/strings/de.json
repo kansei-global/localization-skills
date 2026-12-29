@@ -1,0 +1,25 @@
+{
+  "_meta": {"lang": "de", "dir": "ltr", "lang_path": "de/", "font_stack": "Arial, Helvetica, sans-serif"},
+  "shared": {
+    "signoff": "Ihr Team von Northwind Tools",
+    "footer_reason": "Sie erhalten diese E-Mail, weil Sie bei Northwind Tools bestellt haben.",
+    "footer_prefs": "E-Mail-Einstellungen"
+  },
+  "order-confirmation": {
+    "subject": "Ihre Bestellung {{order_number}} ist bestätigt",
+    "preheader": "Wir packen sie gerade. So geht es weiter.",
+    "greeting": "Guten Tag {{first_name}},",
+    "thanks": "vielen Dank für Ihre Bestellung. Wir packen sie gerade.",
+    "order_line": "Bestellung {{order_number}}: <b>TorqueSet 40</b>, Lieferung bis {{delivery_date}}.",
+    "cta": "Bestellung ansehen"
+  },
+  "setup-tips": {
+    "subject": "Zwei Schritte vor dem ersten Einsatz",
+    "preheader": "Eine kurze Einrichtung, die später Zeit spart.",
+    "greeting": "Guten Tag {{first_name}},",
+    "intro": "Ihr TorqueSet 40 sollte inzwischen bei Ihnen sein. Zwei kurze Schritte vor dem Start:",
+    "tip_1": "Laden Sie den Akku vollständig. Das dauert etwa 2 Stunden.",
+    "tip_2": "Stellen Sie das Drehmoment für die erste Arbeit auf Stufe 3.",
+    "cta": "Zur Einrichtungsanleitung"
+  }
+}

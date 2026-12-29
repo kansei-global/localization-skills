@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!--
+  Right-to-left sample of the one-pager template. Same structure and stylesheet as
+  one-pager-template.html. Only lang, dir and the copy differ.
+  The Hebrew text is sample copy for layout testing. It has not been reviewed by a
+  native editor. Replace it with reviewed copy in your own language (Hebrew, Arabic,
+  Persian, Urdu and so on) and set lang to match.
+  Things this file demonstrates:
+  - Numbers, times, percentages, Latin names and email addresses sit inside <bdi>.
+  - The directional arrow and the hero line art carry class="mirror-rtl". The logo does not.
+  - A footnote that begins with a Latin name is wrapped so the line still runs right to left.
+  Check budgets:  python3 scripts/word_budget.py one-pager-rtl-sample.html
+-->
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northwind Tools - One-Pager (RTL Sample)</title>
+<link rel="stylesheet" href="one-pager.css">
+</head>
+<body>
+
+<!-- ================= SIDE 1: THE PROMISE ================= -->
+<section class="page" id="side-1" aria-label="Side 1">
+
+  <header class="hero block">
+    <svg class="hero-art mirror-rtl" viewBox="0 0 200 260" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <g fill="none" stroke="#F2A65A" stroke-width="1">
+        <path d="M0 210 H70 L110 150 H200"/>
+        <path d="M0 230 H90 L130 170 H200" opacity="0.6"/>
+        <path d="M0 190 H50 L90 130 H200" opacity="0.35"/>
+      </g>
+      <circle cx="110" cy="150" r="4" fill="#F2A65A"/>
+      <circle cx="170" cy="150" r="9" fill="none" stroke="#F2A65A" stroke-width="1.5"/>
+      <circle cx="170" cy="150" r="3" fill="#F2A65A"/>
+    </svg>
+    <div class="brandrow">
+      <span class="logo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#F2A65A"/><path d="M6 17V7l12 10V7" fill="none" stroke="#1D2327" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <bdi>Northwind Tools</bdi>
+      </span>
+      <span class="small" style="color:var(--band-muted)" data-block="tagline" data-max-words="8">השכרת כלי עבודה לקבלנים קטנים</span>
+    </div>
+    <p class="kicker" data-block="kicker" data-max-words="6">באתר, בזמן</p>
+    <h1 class="h1" data-block="headline" data-max-words="10">הכלים באתר עד <bdi>7:00</bdi>. תיקון באותו יום.</h1>
+    <p class="sub" data-block="subhead" data-max-words="22">השכרת כלי עבודה מקצועיים לחברות בנייה קטנות, עם משלוח לאתר ותיקון במקום אם משהו מתקלקל.</p>
+    <div class="proofline" data-block="hero-proof" data-max-words="22">
+      <div class="fig"><span class="num"><bdi>97%</bdi></span><span class="lbl">מהמשלוחים הגיעו בזמן בשנת <bdi>2025</bdi>*</span></div>
+      <div class="fig"><span class="num"><bdi>4</bdi> שעות</span><span class="lbl">להחלפה או תיקון של כלי שהתקלקל, באזור השירות שלנו</span></div>
+    </div>
+  </header>
+
+  <div class="main">
+    <section class="context block">
+      <div>
+        <p class="kicker" style="color:var(--accent);margin-block-end:2mm" data-block="context-kicker" data-max-words="5">המצב</p>
+        <p class="body" data-block="context" data-max-words="45">צוות שמחכה לכלי עולה יותר לשעה מכל השכרה. קנייה משאירה כסף תקוע בציוד שעומד רוב השנה. השכרה מחנות נראית זולה, עד שמישהו מבזבז שעתיים על איסוף והחזרה, ואף אחד לא מגיע כשהכלי מתקלקל.</p>
+      </div>
+      <div class="callout">
+        <h2 class="h3" data-block="shift-title" data-max-words="8">אנחנו מביאים. אנחנו מתקנים.</h2>
+        <p class="body" data-block="shift" data-max-words="30">מזמינים עד <bdi>16:00</bdi>, והכלי באתר עד <bdi>7:00</bdi> ביום העבודה הבא, אחרי טיפול ובדיקה. אם הוא מתקלקל, מחליפים או מתקנים בתוך ארבע שעות עבודה.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="offers-kicker" data-max-words="5">מה מקבלים</p>
+        <h2 class="h2" data-block="offers-title" data-max-words="9">טלפון אחד מכסה את שלושתם.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="idx"><bdi>01</bdi></span>
+          <h3 class="h3" data-block="offer-1-name" data-max-words="4">משלוח לאתר</h3>
+          <p class="outcome" data-block="offer-1-outcome" data-max-words="12">הצוות מתחיל בזמן, והכלי הנכון כבר שם.</p>
+          <p class="body" data-block="offer-1-body" data-max-words="28">מביאים ואוספים בשער האתר. אף אחד לא עוזב את העבודה כדי לעמוד בתור. שעות ההזמנה וההגעה כתובות בתנאי ההשכרה.</p>
+        </article>
+        <article class="card featured">
+          <span class="idx"><bdi>02</bdi></span>
+          <h3 class="h3" data-block="offer-2-name" data-max-words="4">תיקון באותו יום</h3>
+          <p class="outcome" data-block="offer-2-outcome" data-max-words="12">כלי מקולקל עולה שעות, לא ימים.</p>
+          <p class="body" data-block="offer-2-body" data-max-words="28">שני רכבי שירות בדרכים בכל יום עבודה. באזור השירות שלנו, כלי חלופי או טכנאי מגיעים בתוך ארבע שעות עבודה.</p>
+        </article>
+        <article class="card">
+          <span class="idx"><bdi>03</bdi></span>
+          <h3 class="h3" data-block="offer-3-name" data-max-words="4">צי מוכן לעבודה</h3>
+          <p class="outcome" data-block="offer-3-outcome" data-max-words="12">אפשר לסמוך על מה שמגיע.</p>
+          <p class="body" data-block="offer-3-body" data-max-words="28">כל כלי עובר טיפול ובדיקה בין השכרות ונושא תווית עם תאריך. לכל מספר סידורי נשמר רישום בסדנה.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <footer class="foot small muted">
+    <span><bdi>Northwind Tools</bdi></span>
+    <span><bdi>1 / 2</bdi></span>
+  </footer>
+</section>
+
+<!-- ================= SIDE 2: THE PROOF AND THE NEXT STEP ================= -->
+<section class="page" id="side-2" aria-label="Side 2">
+
+  <div class="main" style="padding-block-start:11mm">
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="results-kicker" data-max-words="5">הנתונים</p>
+        <h2 class="h2" data-block="results-title" data-max-words="9">מספרים מהרישומים שלנו.</h2>
+      </div>
+      <div class="results">
+        <div class="res"><span class="num"><bdi>1,940</bdi></span><span class="lbl" data-block="result-1-label" data-max-words="3">בזמן</span><p class="small muted" data-block="result-1" data-max-words="14">מתוך <bdi>2,000</bdi> משלוחים הגיעו לאתר עד <bdi>7:00</bdi> בשנת <bdi>2025</bdi>*</p></div>
+        <div class="res"><span class="num"><bdi>2:40</bdi></span><span class="lbl" data-block="result-2-label" data-max-words="3">זמן תיקון</span><p class="small muted" data-block="result-2" data-max-words="14">זמן ממוצע מהטלפון ועד כלי עובד בשנת <bdi>2025</bdi>*</p></div>
+        <div class="res"><span class="num"><bdi>8</bdi> מתוך <bdi>10</bdi></span><span class="lbl" data-block="result-3-label" data-max-words="3">חוזרים</span><p class="small muted" data-block="result-3" data-max-words="14">חברות ששכרו בשנת <bdi>2024</bdi> שכרו שוב בשנת <bdi>2025</bdi>*</p></div>
+        <div class="res"><span class="num"><bdi>310</bdi></span><span class="lbl" data-block="result-4-label" data-max-words="3">כלים</span><p class="small muted" data-block="result-4" data-max-words="14">בצי, כל אחד עם תווית טיפול מתוארכת</p></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <p class="kicker" data-block="steps-kicker" data-max-words="5">מתחילים</p>
+        <h2 class="h2" data-block="steps-title" data-max-words="9">מהטלפון ועד כלי עובד בארבעה שלבים.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="idx"><bdi>01</bdi></span><h3 class="h3" data-block="step-1-name" data-max-words="3">מתקשרים או מזמינים</h3><p class="small muted" data-block="step-1" data-max-words="18">מספרים לנו על העבודה והתאריכים. אם לא בטוחים איזה כלי צריך, נציע.</p></div>
+        <div class="step"><span class="idx"><bdi>02</bdi></span><h3 class="h3" data-block="step-2-name" data-max-words="3">אנחנו מביאים</h3><p class="small muted" data-block="step-2" data-max-words="18">באתר עד <bdi>7:00</bdi> ביום העבודה הבא, עם מסירה של חמש דקות.</p></div>
+        <div class="step"><span class="idx"><bdi>03</bdi></span><h3 class="h3" data-block="step-3-name" data-max-words="3">עובדים</h3><p class="small muted" data-block="step-3" data-max-words="18">אם משהו מתקלקל, טלפון אחד מביא כלי חלופי או טכנאי.</p></div>
+        <div class="step"><span class="idx"><bdi>04</bdi></span><h3 class="h3" data-block="step-4-name" data-max-words="3">אנחנו אוספים</h3><p class="small muted" data-block="step-4" data-max-words="18">משאירים בשער. חשבונית אחת על הימים שבהם השתמשתם.</p></div>
+      </div>
+    </section>
+
+    <section class="trust block">
+      <figure>
+        <blockquote data-block="quote" data-max-words="30">"המסור מת בעשר. באחת כבר חתכנו שוב. מאז הפסקתי לקנות כלים לגיבוי."</blockquote>
+        <figcaption class="small muted by" data-block="quote-by" data-max-words="12">מנהל אתר, חברת שיפוצים של שנים עשר עובדים (מצוטט באישור)</figcaption>
+      </figure>
+      <div>
+        <p class="small muted" style="margin-block-end:2mm" data-block="trust-label" data-max-words="8">חברות ששוכרות מאיתנו</p>
+        <div class="names"><span><bdi>Harbor Build</bdi></span><span><bdi>Elm Street Roofing</bdi></span><span><bdi>Castle Interiors</bdi></span><span><bdi>Ridge Carpentry</bdi></span><span><bdi>Bright Kitchens</bdi></span></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="cta block">
+    <p class="kicker" data-block="cta-kicker" data-max-words="6">העבודה הבאה שלכם</p>
+    <h2 class="h2" data-block="cta-title" data-max-words="12">ספרו לנו על העבודה. הכלי יחכה שם.</h2>
+    <div class="row">
+      <a class="btn" data-cta="primary" data-block="cta-button" data-max-words="5" href="https://example.com/book">להזמנת משלוח
+        <svg class="mirror-rtl" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="secondary" data-cta="secondary" data-block="cta-secondary" data-max-words="10" href="https://example.com/price-list">עוד לא מוכנים? למחירון</a>
+    </div>
+    <div class="contacts">
+      <a href="mailto:hello@example.com"><bdi>hello@example.com</bdi></a>
+      <a href="https://example.com"><bdi>example.com</bdi></a>
+      <span><bdi>555 0100</bdi></span>
+    </div>
+  </section>
+
+  <div class="footnotes block" style="padding-block-start:3mm">
+    <p class="note" data-block="footnote-1" data-max-words="25"><bdi dir="rtl">* <bdi>Northwind Tools</bdi>, רישומי משלוחים וסדנה, ינואר עד דצמבר <bdi>2025</bdi>. באזור השירות בלבד.</bdi></p>
+  </div>
+  <footer class="foot small muted">
+    <span><bdi>Northwind Tools</bdi></span>
+    <span><bdi>2 / 2</bdi></span>
+  </footer>
+</section>
+
+<!-- Screen-only fit check. It marks a page whose content is taller than the sheet. No network use. -->
+<script>
+(function () {
+  function check() {
+    var bad = 0;
+    document.querySelectorAll('.page').forEach(function (p) {
+      var over = p.scrollHeight > p.clientHeight + 1 || p.scrollWidth > p.clientWidth + 1;
+      p.classList.toggle('overflowing', over);
+      if (over) { bad += 1; }
+    });
+    var w = document.querySelector('.fit-warning');
+    if (bad && !w) {
+      w = document.createElement('div');
+      w.className = 'fit-warning screen-only';
+      document.body.appendChild(w);
+    }
+    if (w) { w.textContent = bad ? bad + ' page(s) overflow. Cut copy until the red outline disappears.' : ''; w.style.display = bad ? '' : 'none'; }
+    document.documentElement.setAttribute('data-overflow', String(bad));
+  }
+  window.addEventListener('load', check);
+  window.addEventListener('resize', check);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+ "cart.items.one": "{n} wrench in your cart",
+ "cart.items.other": "{n} wrenches in your cart",
+ "cart.total": "Total: {amount}",
+ "form.sent": "Thank you. Your message is on its way."
+}

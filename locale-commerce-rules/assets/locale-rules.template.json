@@ -1,0 +1,104 @@
+{
+  "_about": "Locale rules table. One entry per market locale. Every page, form, email and document reads its language, currency and formats from here and from nowhere else. Keys that start with an underscore are notes and are ignored by the checker. Replace the example values. Tax and legal values must be confirmed by a qualified local adviser.",
+  "defaultLocale": "en-US",
+  "products": ["starter-plan", "pro-plan", "setup-fee"],
+  "locales": {
+    "en-US": {
+      "status": "published",
+      "language": "en",
+      "region": "US",
+      "dir": "ltr",
+      "urlPrefix": "/",
+      "hreflang": "en-US",
+      "currency": "USD",
+      "numberingSystem": "latn",
+      "prices": { "starter-plan": 29, "pro-plan": 79, "setup-fee": 150 },
+      "_pricesNote": "Amounts in major units as shown to the buyer. Set by hand per currency. Reviewed on the date below.",
+      "pricesReviewed": "2025-01-15",
+      "tax": {
+        "display": "exclusive",
+        "label": "plus applicable sales tax",
+        "name": "Sales tax",
+        "showBreakdownAt": "checkout"
+      },
+      "formats": {
+        "dateStyle": "medium",
+        "hourCycle": "h12",
+        "firstDayOfWeek": "sun",
+        "defaultTimeZone": "America/New_York",
+        "measurement": "us",
+        "paperSize": "letter"
+      },
+      "address": {
+        "lines": ["{name}", "{street}", "{city}, {region} {postalCode}", "{country}"],
+        "regionLabel": "State",
+        "postalCodeLabel": "ZIP code",
+        "postalCodeExample": "12345",
+        "required": ["name", "street", "city", "region", "postalCode"]
+      },
+      "phone": { "callingCode": "+1", "example": "+1 555 0100" },
+      "personName": { "order": "given-family", "fields": ["givenName", "familyName"] },
+      "legal": {
+        "terms": "/terms/",
+        "privacy": "/privacy/",
+        "refunds": "/refunds/",
+        "imprint": null,
+        "reviewedBy": "",
+        "reviewedOn": ""
+      },
+      "emails": { "language": "en", "templates": "emails/en-US/", "fromName": "Northwind Tools" },
+      "documents": { "language": "en", "currency": "USD", "paperSize": "letter", "templates": "documents/en-US/" },
+      "payments": { "methods": ["card"], "checkoutLanguage": "en" },
+      "support": { "language": "en", "hours": "Mon-Fri 09:00-17:00 ET" },
+      "overrides": { "hide": [], "replace": {}, "_note": "Deliberate differences from the source locale, such as a section that does not apply in this market." }
+    },
+    "de-DE": {
+      "status": "draft",
+      "language": "de",
+      "region": "DE",
+      "dir": "ltr",
+      "urlPrefix": "/de/",
+      "hreflang": "de-DE",
+      "currency": "EUR",
+      "numberingSystem": "latn",
+      "prices": { "starter-plan": 29, "pro-plan": 79, "setup-fee": 149 },
+      "pricesReviewed": "2025-01-15",
+      "tax": {
+        "display": "inclusive",
+        "label": "inkl. MwSt.",
+        "name": "MwSt.",
+        "showBreakdownAt": "cart"
+      },
+      "formats": {
+        "dateStyle": "medium",
+        "hourCycle": "h23",
+        "firstDayOfWeek": "mon",
+        "defaultTimeZone": "Europe/Berlin",
+        "measurement": "metric",
+        "paperSize": "a4"
+      },
+      "address": {
+        "lines": ["{name}", "{street}", "{postalCode} {city}", "{country}"],
+        "regionLabel": null,
+        "postalCodeLabel": "PLZ",
+        "postalCodeExample": "10115",
+        "required": ["name", "street", "postalCode", "city"]
+      },
+      "phone": { "callingCode": "+49", "example": "+49 30 5550100" },
+      "personName": { "order": "given-family", "fields": ["givenName", "familyName"] },
+      "legal": {
+        "terms": "/de/agb/",
+        "privacy": "/de/datenschutz/",
+        "refunds": "/de/widerruf/",
+        "imprint": "/de/impressum/",
+        "reviewedBy": "",
+        "reviewedOn": ""
+      },
+      "emails": { "language": "de", "templates": "emails/de-DE/", "fromName": "Northwind Tools" },
+      "documents": { "language": "de", "currency": "EUR", "paperSize": "a4", "templates": "documents/de-DE/" },
+      "payments": { "methods": ["card", "sepa-debit"], "checkoutLanguage": "de" },
+      "support": { "language": "de", "hours": "Mo-Fr 09:00-17:00 MEZ" },
+      "overrides": { "hide": [], "replace": {} }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Text that may stay in the source language. One entry per line.
+# An entry is a unit id (for kit checks) or the exact visible text (for site and browser checks).
+# Lines starting with # are comments. Say who accepted each entry and why.
+
+# Slogan kept in English in all markets. Accepted by the brand owner.
+Built to stay true
+home.p.built-to-stay-true.1a2b
+
+# Quoted review, kept in the reviewer's own words.
+The best wrench we have had in the shop
